@@ -2,8 +2,8 @@ class Cf2 < Formula
   desc "Codefresh CLI tool, V2"
   homepage "https://codefresh.io/"
   url "https://github.com/codefresh-io/cli-v2.git",
-    tag:      "v1.0.14",
-    revision: "c94e05b91bea1a2c39c4aebf60e4474743a70744"
+    tag:      "v1.0.15",
+    revision: "728779c8e447da9f8c75cf48b79c772be4cc75bf"
   license "Apache-2.0"
 
   depends_on "go" => :build
