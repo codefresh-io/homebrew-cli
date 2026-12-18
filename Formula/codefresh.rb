@@ -1,9 +1,9 @@
 class Codefresh < Formula
     desc "Codefresh CLI provides a full and flexible interface to interact with Codefresh."
     homepage "http://cli.codefresh.io"
-    url "https://github.com/codefresh-io/cli/releases/download/v2.1.3/codefresh-v2.1.3-macos-x64.tar.gz"
-    version "v2.1.3"
-    sha256 "b3fee85a9b158cbbd8803010158afabd410efbe040f17cae3896f0bca7ce8822"
+    url "https://github.com/codefresh-io/cli/releases/download/v3.0.0/codefresh-v3.0.0-macos-x64.tar.gz"
+    version "v3.0.0"
+    sha256 "2cd611ea66e1395f5bced9ad4fc63be83f1019a98a22426ace5871c11884609d"
   
     def install
       bin.install "codefresh"
